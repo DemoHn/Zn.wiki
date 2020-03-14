@@ -1,1 +1,3 @@
-Welcome to the Zn wiki!
+## Zn 语言资料库
+
+此资料库以 Wiki Page 的形式收录了关于 Zn 语言的设计档案，包括语法标准、设计草案等。
